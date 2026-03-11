@@ -1,7 +1,7 @@
 # Studying-markdown-pr
 Repository of exemples.
 
-#Project exemple
+# Project exemple
 ## Language
 ### Variables 
 
